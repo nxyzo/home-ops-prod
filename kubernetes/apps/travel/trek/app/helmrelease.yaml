@@ -30,7 +30,7 @@ spec:
           trek:
             image:
               repository: docker.io/mauriceboe/trek
-              tag: 3.4.1@sha256:ce7fab639b89a6f62d484d1175a7d489a536a8c77291f56c03fec20608d4a3eb
+              tag: 5.2.2@sha256:593377c1aa873fca6d5b513b00abde369fbcfae22ec57754bf1a287e2682d1ee
             args:
               - sh
               - -c
